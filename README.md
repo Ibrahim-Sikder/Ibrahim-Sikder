@@ -1,33 +1,140 @@
-<h1 align="center">Hi 👋, I'm Ibrahim Sikder</h1>
-<h3 align="center">A passionate MERN Stack developer from Bangladesh</h3>
+<div align="center">
+  
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=35&duration=3000&pause=500&color=00FFD1&center=true&vCenter=true&width=800&height=100&lines=🚀+IBRAHIM+SIKDER+🚀;⚡+FULL-STACK++DEVOPS+ARCHITECT+⚡;🏗️+BUILDER+OF+DIGITAL+EMPIRES+🏗️;🔥+3%2B+YEARS+OF+ELITE+ENGINEERING+🔥" alt="Typing SVG" />
 
-- 🔭 I’m currently working on [Ghuronti](ghuronti.com)
+# 💫 **THE CODE ARCHITECT** 💫
+### *MERN Stack Master • DevOps Engineer • System Designer*
 
-- 🌱 I’m currently learning **Next Level Web development**
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO_OFFICIAL-ibrahim--sikder--is.vercel.app-00FFD1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://ibrahim-sikder-is.vercel.app/)
+[![Email](https://img.shields.io/badge/📧_DIRECT_CONTACT-ibrahimsikder5033%40gmail.com-FF2D95?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:ibrahimsikder5033@gmail.com)
+[![GitHub](https://img.shields.io/badge/🐙_GITHUB_PROFILE-ibrahim--sikder-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/ibrahim-sikder)
 
-- 👨‍💻 All of my projects are available at [https://my-nextjs-portfolio-two.vercel.app/](https://my-nextjs-portfolio-two.vercel.app/)
+</div>
 
-- 💬 Ask me about **React, JavaScript, Typescript**
+---
 
-- 📫 How to reach me **ibrahimsikder5033@gmail.com**
+## 🎯 **THE MISSION: BUILDING THE FUTURE**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/ibrahim-sikder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="ibrahim-sikder" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ibrahim-sikder33/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ibrahim-sikder33/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/ibrahim-sikder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="ibrahim-sikder" height="30" width="40" /></a>
-<a href="https://codesandbox.com/ibrahim-sikder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="ibrahim-sikder" height="30" width="40" /></a>
-<a href="https://fb.com/https://web.facebook.com/ibrahim.sikder5033/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://web.facebook.com/ibrahim.sikder5033/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ibrahim-sikder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ibrahim-sikder" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@ibrahimsikder501" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@ibrahimsikder501" height="30" width="40" /></a>
-<a href="https://discord.gg/ibrahim-sikder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ibrahim-sikder" height="30" width="40" /></a>
-</p>
+<div align="center">
+  
+| 🏆 **PRIMARY OBJECTIVE** | 🎓 **FLAGSHIP PROJECT** | ⚙️ **TECH STACK** |
+|:----------------------:|:----------------------:|:----------------:|
+| **Full-Stack & DevOps Excellence** | **School Management Software** | MERN + Next.js + NestJS |
+| **3+ Years Production Experience** | **50+ Schools, 100K+ Students** | PostgreSQL + Redis + Docker + AWS |
+| **Ex-SofyPy • Echo Software • SARPV** | **99.9% Uptime • <500ms Response** | Kafka + Jenkins + Kubernetes |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ibrahim-sikder&show_icons=true&locale=en&layout=compact" alt="ibrahim-sikder" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ibrahim-sikder&show_icons=true&locale=en" alt="ibrahim-sikder" /></p>
+## 🌐 **THE DIGITAL DOMAIN: CONNECT DIRECTLY**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahim-sikder&" alt="ibrahim-sikder" /></p>
+<div align="center">
+  
+| PLATFORM | HANDLE | STATUS |
+|:--------:|:------:|:------:|
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-sikder33/) | Ibrahim Sikder | `Active Daily` |
+| [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://web.facebook.com/ibrahim.sikder5033/) | Ibrahim Sikder | `Connect Freely` |
+| [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/ibrahim-sikder) | Ibrahim Sikder | `Top Contributor` |
+| [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://www.leetcode.com/ibrahim-sikder) | Ibrahim Sikder | `Problem Solver` |
+| [![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/ibrahim-sikder) | Ibrahim Sikder | `Creative Lab` |
+| [![CodeSandbox](https://img.shields.io/badge/CodeSandbox-151515?style=flat-square&logo=codesandbox&logoColor=white)](https://codesandbox.com/ibrahim-sikder) | Ibrahim Sikder | `Sandbox Expert` |
+| [![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454?style=flat-square&logo=hackerearth&logoColor=white)](https://www.hackerearth.com/@ibrahimsikder501) | @ibrahimsikder501 | `Competitive Coder` |
+| [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/ibrahim-sikder) | Ibrahim Sikder | `Community Hub` |
+
+</div>
+
+---
+
+## ⚡ **THE TECHNOLOGY ARSENAL**
+
+<div align="center">
+  
+### **FRONTEND: THE VISUAL LAYER**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0D1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white&labelColor=0D1117)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0D1117)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=0D1117)
+![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white&labelColor=0D1117)
+
+### **BACKEND: THE LOGIC ENGINE**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0D1117)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=0D1117)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white&labelColor=0D1117)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=0D1117)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=0D1117)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white&labelColor=0D1117)
+
+### **DATABASES: THE DATA FORTRESS**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0D1117)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0D1117)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=0D1117)
+
+### **DEVOPS & CLOUD: THE INFRASTRUCTURE**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0D1117)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=0D1117)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0D1117)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white&labelColor=0D1117)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white&labelColor=0D1117)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white&labelColor=0D1117)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white&labelColor=0D1117)
+
+### **DESIGN & TOOLS: THE CRAFTSMAN**
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white&labelColor=0D1117)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white&labelColor=0D1117)
+![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white&labelColor=0D1117)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white&labelColor=0D1117)
+
+</div>
+
+---
+
+## 🔥 **THE ARCHITECTURE BLUEPRINT**
+
+```mermaid
+graph TB
+    subgraph "User Layer"
+        A[Next.js App Router]
+        B[React SPA]
+    end
+    
+    subgraph "API Gateway"
+        C[NestJS/Express API]
+        D[WebSocket Server]
+    end
+    
+    subgraph "Service Layer"
+        E[Auth Service]
+        F[School Mgmt Core]
+        G[Payment Gateway]
+        H[Notification Service]
+    end
+    
+    subgraph "Data Layer"
+        I[(PostgreSQL)]
+        J[(MongoDB)]
+        K[(Redis Cache)]
+    end
+    
+    subgraph "Infrastructure"
+        L[Docker]
+        M[Kubernetes]
+        N[AWS Cloud]
+    end
+    
+    A --> C
+    B --> C
+    C --> E & F & G & H
+    E & F & G & H --> I & J & K
+    L --> M --> N
+    
+    style A fill:#00FFD1,stroke:#00FFD1,stroke-width:2px,color:#0D1117
+    style B fill:#00FFD1,stroke:#00FFD1,stroke-width:2px,color:#0D1117
+    style C fill:#FF2D95,stroke:#FF2D95,stroke-width:2px
+    style F fill:#00FFD1,stroke:#00FFD1,stroke-width:2px,color:#0D1117
+    style N fill:#FF2D95,stroke:#FF2D95,stroke-width:2px
